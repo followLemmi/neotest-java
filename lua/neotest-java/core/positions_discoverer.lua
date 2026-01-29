@@ -14,7 +14,7 @@ local test_method_id = require("neotest-java.core.position_ids.test_method_id")
 --- @param deps neotest-java.PositionsDiscoverer.Dependencies
 --- @return neotest-java.PositionsDiscoverer
 local PositionsDiscoverer = function(deps)
-	local annotations = { "Test", "ParameterizedTest", "TestFactory", "CartesianTest" }
+	local annotations = { "Test", "ParameterizedTest", "TestFactory", "CartesianTest", "RepeatedTest" }
 	local a = vim.iter(annotations)
 		:map(function(v)
 			return string.format([["%s"]], v)
